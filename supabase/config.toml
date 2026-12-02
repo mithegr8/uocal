@@ -1,0 +1,17 @@
+# Supabase CLI settings for running the database on your own computer
+# (`npx supabase start`). Anything not listed uses the CLI's default.
+project_id = "uocal"
+
+[api]
+schemas = ["public"]
+
+[db]
+major_version = 17
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[auth]
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["http://localhost:5173"]
